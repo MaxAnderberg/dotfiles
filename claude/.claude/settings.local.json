@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker compose pull:*)",
+      "Bash(docker compose:*)",
+      "Bash(apt upgrade:*)",
+      "Bash(reboot)",
+      "Bash(docker --version:*)",
+      "Bash(cat:*)",
+      "Bash(docker volume inspect:*)",
+      "Bash(xargs:*)",
+      "Bash(openssl rand:*)"
+    ]
+  }
+}
